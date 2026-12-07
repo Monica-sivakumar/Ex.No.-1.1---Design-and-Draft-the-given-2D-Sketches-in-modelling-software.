@@ -12,37 +12,70 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
+Step 1: Create the Main Sketch
+Open Fusion 360 → Design → Solid → Create Sketch and select the XY
+Plane. Draw horizontal
+and vertical construction lines and create the basic outer profile using Line,
+Circle and Arc tools.
+Use the given dimensions such as 65 mm, 47 mm, 24 mm and 26 mm.
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+<img width="537" height="572" alt="image" src="https://github.com/user-attachments/assets/bd5b0a9e-e71a-4378-9d6b-01141b8076c8" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+Step 2: Draw the Circular Features
+Create the top and bottom circular portions. Use Ø32 mm and Ø20 mm for the
+top portion, Ø20
+mm and Ø14 mm for the side lugs, and Ø20 mm and Ø10 mm for the bottom
+lug. Apply the
+required R16, R7 and R10 dimensions.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="540" height="737" alt="image" src="https://github.com/user-attachments/assets/c3ae0c71-eeff-4954-ad6e-a52c78435a0c" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+Step 3: Create the Curved Outer Profile
+Use Arc and Tangent tools to complete the curved body. Apply R64 mm, R33
+mm, R20 mm and
+R10 mm as shown in the given drawing. Use Mirror to maintain symmetry and
+Trim to remove
+unwanted lines.
+Step 4: Create the Central Cut-outCreate the central six-lobed profile using
+Circle and Arc tools. Apply the given Ø60 mm, Ø40
+mm, R20 mm and R6 mm dimensions. Use Trim, Tangent and Symmetry
+constraints to obtain
+the required shape.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="503" height="690" alt="image" src="https://github.com/user-attachments/assets/baaecd9f-4002-497b-a3e1-f5bd888e6c23" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+Step 5: Extrude the Component
+Click Finish Sketch and select the main profile. Use Create → Extrude to give
+the base its
+required thickness. Create the vertical support using another sketch and use
+Extrude → Join to
+combine it with the base.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="455" height="442" alt="image" src="https://github.com/user-attachments/assets/641d4ac6-422e-4018-bc42-cab8aaf2a0d0" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+Step 6: Create the Holes and Cuts
+Create sketches for the Ø20 mm top hole, Ø14 mm side holes and Ø10 mm
+bottom hole. Use
+Extrude → Cut → Through All to create the holes. Similarly, cut the central
+six-lobed profile
+through the component.
+Step 7: Apply Fillets and Complete the Drawing
+Use Modify → Fillet to apply the required curved edges. Check the model in
+Front, Top, Side
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
+<img width="640" height="508" alt="image" src="https://github.com/user-attachments/assets/65ca860e-f53c-4a17-b327-ca84959ea636" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+and Isometric views. Finally, select Drawing → From Design, insert the
+required views and dimensions, and complete the title block.
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+<img width="502" height="702" alt="image" src="https://github.com/user-attachments/assets/d68b97a3-bd1c-405d-8454-1e12e7178b3c" />
 
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+<img width="867" height="695" alt="image" src="https://github.com/user-attachments/assets/13638a90-99e2-4886-b8a0-9f833e72d255" />
 
+<img width="845" height="563" alt="image" src="https://github.com/user-attachments/assets/3dd05421-15da-472d-8d42-bc1f2df0ebd5" />
 
 ## RESULT
 Thus the given sketch is drawn and drafted using fusion 360 tool.
