@@ -13,7 +13,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 Step 1: Create the Main Sketch
-Open Fusion 360 → Design → Solid → Create Sketch and select the XY
+Open Fusion 360  Design Solid Create Sketch and select the XY
 Plane. Draw horizontal
 and vertical construction lines and create the basic outer profile using Line,
 Circle and Arc tools.
@@ -45,10 +45,10 @@ the required shape.
 <img width="503" height="690" alt="image" src="https://github.com/user-attachments/assets/baaecd9f-4002-497b-a3e1-f5bd888e6c23" />
 
 Step 5: Extrude the Component
-Click Finish Sketch and select the main profile. Use Create → Extrude to give
+Click Finish Sketch and select the main profile. Use Create  Extrude to give
 the base its
 required thickness. Create the vertical support using another sketch and use
-Extrude → Join to
+Extrude  Join to
 combine it with the base.
 
 <img width="455" height="442" alt="image" src="https://github.com/user-attachments/assets/641d4ac6-422e-4018-bc42-cab8aaf2a0d0" />
@@ -56,9 +56,10 @@ combine it with the base.
 Step 6: Create the Holes and Cuts
 Create sketches for the Ø20 mm top hole, Ø14 mm side holes and Ø10 mm
 bottom hole. Use
-Extrude → Cut → Through All to create the holes. Similarly, cut the central
+Extrude  Cut  Through All to create the holes. Similarly, cut the central
 six-lobed profile
 through the component.
+
 Step 7: Apply Fillets and Complete the Drawing
 Use Modify → Fillet to apply the required curved edges. Check the model in
 Front, Top, Side
@@ -73,9 +74,12 @@ required views and dimensions, and complete the title block.
 
 
 ## OUTPUT
-<img width="867" height="695" alt="image" src="https://github.com/user-attachments/assets/13638a90-99e2-4886-b8a0-9f833e72d255" />
 
-<img width="845" height="563" alt="image" src="https://github.com/user-attachments/assets/3dd05421-15da-472d-8d42-bc1f2df0ebd5" />
+<img width="920" height="748" alt="edm exp 1 1" src="https://github.com/user-attachments/assets/ad31e282-1160-4114-89f9-3d3c3aa721bf" />
+
+
+<img width="1093" height="780" alt="Screenshot 2026-10-17 104243" src="https://github.com/user-attachments/assets/555aa11c-6c97-474f-9ee8-3815fc0038c4" />
+
 
 ## RESULT
 Thus the given sketch is drawn and drafted using fusion 360 tool.
